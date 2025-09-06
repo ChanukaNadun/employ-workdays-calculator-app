@@ -1,0 +1,1 @@
+// Interface for employee data access

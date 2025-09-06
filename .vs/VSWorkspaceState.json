@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Helpers",
+    "\\Models",
+    "\\Models\\ViewModels",
+    "\\Repositories"
+  ],
+  "SelectedNode": "\\Repositories\\EmployeeRepository.cs",
+  "PreviewInSolutionExplorer": false
+}
